@@ -35,9 +35,6 @@ export const servicePages = {
       { src: '/nutec/WhatsApp Image 2026-11-23 at 8.31.42 PM (3).jpeg', alt: 'Nutec house project' },
       { src: '/nutec/WhatsApp Image 2026-11-23 at 8.31.42 PM.jpeg', alt: 'Nutec house project' },
       { src: '/nutec/WhatsApp Image 2026-11-23 at 8.31.43 PM.jpeg', alt: 'Nutec house project' },
-      { src: '/nutec/WhatsApp Image 2026-11-24 at 12.46.18 PM (1).jpeg', alt: 'Nutec house project' },
-      { src: '/nutec/WhatsApp Image 2026-11-24 at 12.46.18 PM (2).jpeg', alt: 'Nutec house project' },
-      { src: '/nutec/WhatsApp Image 2026-11-24 at 12.46.18 PM.jpeg', alt: 'Nutec house project' },
     ],
   },
   'wendy-houses': {

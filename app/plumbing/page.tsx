@@ -10,6 +10,14 @@ const plumbingImages = [
   { src: '/images/plumbong2.jpeg', alt: 'Plumbing installation project' },
   { src: '/images/plumbing3.jpeg', alt: 'Residential plumbing project' },
   { src: '/images/plumbing4.jpeg', alt: 'Plumbing repair project' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.31 PM.jpeg', alt: 'Plumbing pipework beneath a double kitchen sink' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.31 PM (1).jpeg', alt: 'Kitchen sink and mixer tap installation' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.32 PM.jpeg', alt: 'Double-bowl kitchen sink installation' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.32 PM (1).jpeg', alt: 'Shower installation in a tiled bathroom' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.32 PM (2).jpeg', alt: 'Tiled shower enclosure and fittings' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.32 PM (3).jpeg', alt: 'Bathroom toilet installation' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.33 PM.jpeg', alt: 'Bathroom installation with shower and vanity' },
+  { src: '/images/WhatsApp Image 2026-12-01 at 12.06.33 PM (1).jpeg', alt: 'Completed bathroom plumbing and fixtures' },
 ]
 
 export const metadata: Metadata = {
