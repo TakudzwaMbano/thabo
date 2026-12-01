@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { MotionLink, Reveal } from '@/components/motion-primitives'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
 import { ServiceWhyChoose } from '@/components/service-detail-page'
+import { WHATSAPP_LINK } from '@/lib/whatsapp'
 
 const plumbingImages = [
   { src: '/images/plumbing1.jpeg', alt: 'Plumbing work completed by Nutec Masters' },
@@ -88,7 +89,7 @@ export default function PlumbingPage() {
           <span className="brand-logo-frame"><img className="brand-logo" src="/logos/logo.jpeg" alt="Nutec Masters" /></span>
         </Link>
         <MotionLink href="/#services">BACK TO ALL SERVICES <span aria-hidden="true">→</span></MotionLink>
-        <a className="whatsapp-footer-link" href="https://wa.me/27751079569" target="_blank" rel="noreferrer"><WhatsAppIcon />075 107 9569</a>
+        <a className="whatsapp-footer-link" href={WHATSAPP_LINK} target="_blank" rel="noreferrer"><WhatsAppIcon />075 107 9569</a>
         <span>© 2026 Nutec Masters. All rights reserved.</span>
       </footer>
     </div>

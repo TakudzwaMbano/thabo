@@ -2,6 +2,8 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { PriceGuideEdgeButton } from '@/components/price-guide-edge-button'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
+import { Preloader } from '@/components/preloader'
+import { WHATSAPP_LINK } from '@/lib/whatsapp'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -27,11 +29,12 @@ export default function RootLayout({
   return (
     <html lang="en-ZA">
       <body className="antialiased">
+        <Preloader />
         {children}
         <PriceGuideEdgeButton />
         <a
           className="whatsapp-edge-button"
-          href="https://wa.me/27751079569"
+          href={WHATSAPP_LINK}
           target="_blank"
           rel="noreferrer"
           aria-label="Chat with Nutec Masters on WhatsApp"

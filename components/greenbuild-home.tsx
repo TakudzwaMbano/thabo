@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Reveal, staggerItemVariants, StaggerGroup } from '@/components/motion-primitives'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
+import { WHATSAPP_LINK } from '@/lib/whatsapp'
 
 const photos = {
   hero: '/nutec/nutec cover pic.jpeg',
@@ -431,7 +432,7 @@ function Contact() {
           <p>We&apos;ll be in touch to understand your needs and discuss a quote.</p>
           <div className="contact-details">
             <a href="tel:+27751079569"><small>CALL</small>075 107 9569</a>
-            <a href="https://wa.me/27751079569" target="_blank" rel="noreferrer"><small><WhatsAppIcon />WHATSAPP</small>075 107 9569</a>
+            <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer"><small><WhatsAppIcon />WHATSAPP</small>075 107 9569</a>
             <a href="mailto:nutecmasters1@gmail.com"><small>EMAIL</small>nutecmasters1@gmail.com</a>
           </div>
         </Reveal>
@@ -460,7 +461,7 @@ function Footer() {
         <div className="footer-column footer-contact">
           <h3>CONTACT</h3>
           <a href="tel:+27751079569">075 107 9569</a>
-          <a className="whatsapp-footer-link" href="https://wa.me/27751079569" target="_blank" rel="noreferrer"><WhatsAppIcon />075 107 9569</a>
+          <a className="whatsapp-footer-link" href={WHATSAPP_LINK} target="_blank" rel="noreferrer"><WhatsAppIcon />075 107 9569</a>
           <a href="mailto:nutecmasters1@gmail.com">nutecmasters1@gmail.com</a>
         </div>
       </div>
