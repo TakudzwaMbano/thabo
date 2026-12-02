@@ -467,7 +467,7 @@ function Footer() {
       </div>
       <div className="footer-bottom">
         <span>© 2026 Nutec Masters. All rights reserved.</span>
-        <span>DESIGNED AND BUILT BY TK MBAX <a href="tel:+263714913385">0714913385</a></span>
+        <span>DEVELOPED BY TK MBAX <a href="https://wa.me/263714913385" target="_blank" rel="noreferrer">+263 714 913 385</a></span>
       </div>
     </footer>
   )

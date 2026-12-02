@@ -94,6 +94,7 @@ export function ServiceDetailPage({ service }: { service: ServicePageContent }) 
         </Link>
         <MotionLink href="/#services">BACK TO ALL SERVICES <span aria-hidden="true">→</span></MotionLink>
         <a className="whatsapp-footer-link" href={WHATSAPP_LINK} target="_blank" rel="noreferrer"><WhatsAppIcon />075 107 9569</a>
+        <span>DEVELOPED BY TK MBAX <a href="https://wa.me/263714913385" target="_blank" rel="noreferrer">+263 714 913 385</a></span>
         <span>© 2026 Nutec Masters. All rights reserved.</span>
       </footer>
     </div>

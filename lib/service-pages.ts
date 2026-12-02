@@ -82,6 +82,11 @@ export const servicePages = {
       { src: '/flooring/flooring cover.jpeg', alt: 'Finished flooring project' },
       { src: '/flooring/WhatsApp Image 2026-11-23 at 8.38.57 PM.jpeg', alt: 'Flooring project' },
       { src: '/flooring/WhatsApp Image 2026-11-23 at 8.38.58 PM.jpeg', alt: 'Flooring project' },
+      { src: '/flooring/WhatsApp Image 2026-12-01 at 6.28.03 PM (1).jpeg', alt: 'Flooring project' },
+      { src: '/flooring/WhatsApp Image 2026-12-01 at 6.28.03 PM.jpeg', alt: 'Flooring project' },
+      { src: '/flooring/WhatsApp Image 2026-12-01 at 6.28.05 PM (1).jpeg', alt: 'Flooring project' },
+      { src: '/flooring/WhatsApp Image 2026-12-01 at 6.28.05 PM (2).jpeg', alt: 'Flooring project' },
+      { src: '/flooring/WhatsApp Image 2026-12-01 at 6.28.05 PM.jpeg', alt: 'Flooring project' },
     ],
   },
   'painting-paving': {
