@@ -1,10 +1,12 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
+import { SeoJsonLd } from '@/components/seo-json-ld'
+import { createPageMetadata, SITE_URL } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'Wendy House Price Guide | Nutec Masters',
-  description: 'Starting Wendy house prices for timber and Nutec Wendy houses in Cape Town.',
-}
+export const metadata = createPageMetadata({
+  title: 'Wendy House Prices in Cape Town | Nutec Masters',
+  description: 'Compare starting prices for wooden and Nutec Wendy houses by size and roof type. Review the Cape Town price guide and request a tailored quote.',
+  path: '/price-guide',
+})
 
 type PriceRow = {
   width: string
@@ -108,6 +110,29 @@ function PriceTable({ title, description, rows, buildType }: { title: string; de
 export default function PriceGuidePage() {
   return (
     <main className="price-guide-page">
+      <SeoJsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: 'Wendy House Prices in Cape Town | Nutec Masters',
+            description: 'Starting prices for wooden and Nutec Wendy houses by size and roof type.',
+            url: `${SITE_URL}/price-guide`,
+            inLanguage: 'en-ZA',
+            isPartOf: { '@id': `${SITE_URL}/#website` },
+            breadcrumb: { '@id': `${SITE_URL}/price-guide#breadcrumb` },
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            '@id': `${SITE_URL}/price-guide#breadcrumb`,
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+              { '@type': 'ListItem', position: 2, name: 'Wendy House Price Guide', item: `${SITE_URL}/price-guide` },
+            ],
+          },
+        ]}
+      />
       <header className="price-guide-header">
         <Link className="brand" href="/#home" aria-label="Nutec Masters home">
           <span className="brand-logo-frame">
@@ -120,7 +145,7 @@ export default function PriceGuidePage() {
       <div className="price-guide-content">
         <section className="price-guide-intro">
           <p className="eyebrow">WENDY HOUSE PRICES</p>
-          <h1>Price guide</h1>
+          <h1>Wendy house price guide</h1>
           <p>Starting prices for Wendy houses by size and roof type. Pick a build type, find your size, and ask for a quote on WhatsApp.</p>
         </section>
 

@@ -1,5 +1,7 @@
 import Link from 'next/link'
 import type { ServicePageContent } from '@/lib/service-pages'
+import { SeoJsonLd } from '@/components/seo-json-ld'
+import { SITE_NAME, SITE_URL } from '@/lib/seo'
 import { MotionLink, Reveal } from '@/components/motion-primitives'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
 import { WHATSAPP_LINK } from '@/lib/whatsapp'
@@ -21,6 +23,8 @@ export function ServiceWhyChoose() {
 }
 
 export function ServiceDetailPage({ service }: { service: ServicePageContent }) {
+  const pageUrl = `${SITE_URL}/${service.slug}`
+
   return (
     <div className="service-detail-page">
       <header className="service-detail-header">
@@ -36,6 +40,41 @@ export function ServiceDetailPage({ service }: { service: ServicePageContent }) 
       </header>
 
       <main>
+        <SeoJsonLd
+          data={[
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebPage',
+              name: `${service.title} in Cape Town | ${SITE_NAME}`,
+              description: service.description,
+              url: pageUrl,
+              inLanguage: 'en-ZA',
+              isPartOf: { '@id': `${SITE_URL}/#website` },
+              breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              name: service.title,
+              description: service.description,
+              provider: { '@id': `${SITE_URL}/#organization`, name: SITE_NAME },
+              areaServed: [
+                { '@type': 'City', name: 'Cape Town' },
+                { '@type': 'AdministrativeArea', name: 'Western Cape' },
+              ],
+              url: pageUrl,
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              '@id': `${pageUrl}#breadcrumb`,
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+                { '@type': 'ListItem', position: 2, name: service.title, item: pageUrl },
+              ],
+            },
+          ]}
+        />
         <section className="service-detail-hero">
           <Reveal className="service-detail-copy">
             <p className="eyebrow">NUTEC MASTERS SERVICES / {service.number}</p>
@@ -66,7 +105,7 @@ export function ServiceDetailPage({ service }: { service: ServicePageContent }) 
             <div className="service-detail-gallery-grid">
               {service.gallery.map((image, index) => (
                 <Reveal className="service-detail-gallery-item" key={image.src} delay={(index % 6) * 0.04}>
-                  <img src={image.src} alt={image.alt} loading="lazy" />
+                  <img src={image.src} alt={`${image.alt} ${index + 1}`} loading="lazy" />
                 </Reveal>
               ))}
             </div>

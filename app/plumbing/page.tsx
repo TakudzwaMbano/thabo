@@ -1,8 +1,9 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
+import { SeoJsonLd } from '@/components/seo-json-ld'
 import { MotionLink, Reveal } from '@/components/motion-primitives'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
 import { ServiceWhyChoose } from '@/components/service-detail-page'
+import { createPageMetadata, SITE_NAME, SITE_URL } from '@/lib/seo'
 import { WHATSAPP_LINK } from '@/lib/whatsapp'
 
 const plumbingImages = [
@@ -20,10 +21,11 @@ const plumbingImages = [
   { src: '/images/WhatsApp Image 2026-12-01 at 12.06.33 PM (1).jpeg', alt: 'Completed bathroom plumbing and fixtures' },
 ]
 
-export const metadata: Metadata = {
-  title: 'Plumbing Services | Nutec Masters',
-  description: 'Professional plumbing installation and repairs for residential and commercial properties across Cape Town and the Western Cape.',
-}
+export const metadata = createPageMetadata({
+  title: 'Plumbing Services in Cape Town | Nutec Masters',
+  description: 'Request residential or commercial plumbing installation and repair services in Cape Town and the Western Cape from Nutec Masters.',
+  path: '/plumbing',
+})
 
 export default function PlumbingPage() {
   return (
@@ -39,6 +41,41 @@ export default function PlumbingPage() {
       </header>
 
       <main>
+        <SeoJsonLd
+          data={[
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebPage',
+              name: 'Plumbing Services in Cape Town | Nutec Masters',
+              description: 'Residential and commercial plumbing installation and repair services in Cape Town and the Western Cape.',
+              url: `${SITE_URL}/plumbing`,
+              inLanguage: 'en-ZA',
+              isPartOf: { '@id': `${SITE_URL}/#website` },
+              breadcrumb: { '@id': `${SITE_URL}/plumbing#breadcrumb` },
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Service',
+              name: 'Plumbing services',
+              serviceType: 'Plumbing installation and repairs',
+              provider: { '@id': `${SITE_URL}/#organization`, name: SITE_NAME },
+              areaServed: [
+                { '@type': 'City', name: 'Cape Town' },
+                { '@type': 'AdministrativeArea', name: 'Western Cape' },
+              ],
+              url: `${SITE_URL}/plumbing`,
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              '@id': `${SITE_URL}/plumbing#breadcrumb`,
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+                { '@type': 'ListItem', position: 2, name: 'Plumbing Services', item: `${SITE_URL}/plumbing` },
+              ],
+            },
+          ]}
+        />
         <section className="plumbing-hero">
           <Reveal className="plumbing-hero-copy">
             <p className="eyebrow">NUTEC MASTERS SERVICES / 03</p>

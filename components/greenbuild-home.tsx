@@ -253,7 +253,7 @@ function Services() {
               <div className="service-info">
                 <h3>{title}</h3>
                 <p>{description}</p>
-                <Link href={`/${slug}`} className="text-link">VIEW SERVICE <span aria-hidden="true">→</span></Link>
+                <Link href={`/${slug}`} className="text-link">VIEW {title} <span aria-hidden="true">→</span></Link>
               </div>
             </motion.article>
           )

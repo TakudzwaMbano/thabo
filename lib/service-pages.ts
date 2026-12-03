@@ -1,5 +1,6 @@
 export type ServicePageContent = {
   number: string
+  slug: string
   title: string
   heading: string
   description: string
@@ -12,9 +13,10 @@ export type ServicePageContent = {
 export const servicePages = {
   'nutec-houses': {
     number: '01',
+    slug: 'nutec-houses',
     title: 'Nutec Houses',
-    heading: 'Built to last.',
-    description: 'Premium Nutec board construction for durable, weather-resistant structures built around your needs.',
+    heading: 'Nutec houses built to last.',
+    description: 'Premium Nutec board construction for durable, weather-resistant structures built around your needs in Cape Town and the Western Cape.',
     image: '/nutec/nutec cover pic.jpeg',
     imageAlt: 'Nutec house project',
     details: ['Durable Nutec board construction', 'Weather-resistant materials', 'Project-specific design and quotation'],
@@ -39,9 +41,10 @@ export const servicePages = {
   },
   'wendy-houses': {
     number: '02',
+    slug: 'wendy-houses',
     title: 'Wendy Houses',
-    heading: 'Make room for more.',
-    description: 'Custom Wendy houses for extra living space, home offices or garden rooms.',
+    heading: 'Wendy houses that make room for more.',
+    description: 'Custom Wendy houses for extra living space, home offices or garden rooms in Cape Town and the Western Cape.',
     image: '/wendy houses/WhatsApp Image 2026-11-23 at 8.34.08 PM.jpeg',
     imageAlt: 'Completed Wendy house project',
     details: ['Extra living space', 'Home office use', 'Garden room options'],
@@ -56,9 +59,10 @@ export const servicePages = {
   },
   electrical: {
     number: '04',
+    slug: 'electrical',
     title: 'Electrical Services',
-    heading: 'Power your space.',
-    description: 'Professional electrical services including wiring, installations and safety inspections.',
+    heading: 'Electrical services to power your space.',
+    description: 'Professional electrical services including wiring, installations and safety inspections in Cape Town and the Western Cape.',
     image: '/electrical/cover.jpeg',
     imageAlt: 'Completed electrical project',
     details: ['Wiring', 'Electrical installations', 'Safety inspections'],
@@ -72,9 +76,10 @@ export const servicePages = {
   },
   flooring: {
     number: '05',
+    slug: 'flooring',
     title: 'Flooring',
-    heading: 'A better foundation.',
-    description: 'Quality flooring solutions from tile to hardwood, installed with precision and care.',
+    heading: 'Flooring that sets a better foundation.',
+    description: 'Quality tile and hardwood flooring installed with precision and care in Cape Town and the Western Cape.',
     image: '/flooring/flooring cover.jpeg',
     imageAlt: 'Finished flooring project',
     details: ['Tile flooring', 'Hardwood flooring', 'Careful installation'],
@@ -91,9 +96,10 @@ export const servicePages = {
   },
   'painting-paving': {
     number: '06',
+    slug: 'painting-paving',
     title: 'Painting & Paving',
-    heading: 'Finishing touches.',
-    description: 'Complete painting services and professional paving for driveways and outdoor areas.',
+    heading: 'Painting and paving, finished right.',
+    description: 'Complete painting services and professional paving for driveways and outdoor areas in Cape Town and the Western Cape.',
     image: '/paving/WhatsApp Image 2026-11-23 at 8.45.41 PM.jpeg',
     imageAlt: 'Finished paving project',
     details: ['Painting services', 'Driveway paving', 'Outdoor areas'],
